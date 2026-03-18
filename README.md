@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Boshra 👋
 
-<!--
-**boshra-dev/boshra-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Front-End Developer (React.js)  
+📍Syria
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I’m a passionate Front-End Developer specializing in building responsive and interactive web applications using React.js. I enjoy transforming ideas into real-world user-friendly interfaces and working with APIs to deliver dynamic data-driven experiences.
+
+---
+
+## 🛠️ Tech Stack
+- JavaScript (ES6+)
+- React.js
+- HTML5 & CSS3
+- REST APIs
+- Git & GitHub
+
+---
+
+## 📌 Projects
+### 🌦 Weather App
+- Live Demo: [coming soon]
+- GitHub: https://github.com/boshra-dev/weather-app
+
+---
+
+## 📫 Contact Me
+- LinkedIn: [coming soon]
